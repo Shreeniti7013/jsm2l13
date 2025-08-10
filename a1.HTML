@@ -1,0 +1,35 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+   <!--Note-Go live to check-->
+<form name="form1" onsubmit="validate1()" >
+  <label> Enter your name</label><br>
+  <input  type="text" name="name1"><br><br>
+  <label>Enter your roll number(1-40)</label><br>
+  <input type="number" name="roll"min="1" max="40"><br><br>
+  <input type="submit" value="submit">
+  <p id="msg"></p>
+
+</form>
+<script>
+  function validate1(){
+var n=document.forms["form1"]["name1"].vallue;
+var r=document.forms["form1"]["roll"].value;
+
+if(n==""| r==""){
+  alert("please write your name and roll number");return false;
+}
+else document.write("your data is saved");
+  }
+</script>
+
+
+
+
+  </body>
+  </html>
